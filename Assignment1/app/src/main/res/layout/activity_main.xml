@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/EAmount"
+        android:layout_width="291dp"
+        android:layout_height="71dp"
+        android:layout_marginTop="16dp"
+        android:ems="10"
+        android:hint="Enter Your Amount"
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.241"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/EName" />
+
+    <EditText
+        android:id="@+id/EName"
+        android:layout_width="264dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="24dp"
+        android:ems="10"
+        android:hint="Enter Expense "
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.156"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <CalendarView
+        android:id="@+id/EDate"
+        android:layout_width="306dp"
+        android:layout_height="303dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.491"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/EAmount" />
+
+    <Button
+        android:id="@+id/Efilter"
+        android:layout_width="123dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="24dp"
+        android:text="Filter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/EDate" />
+
+    <Button
+        android:id="@+id/EShowAll"
+        android:layout_width="125dp"
+        android:layout_height="64dp"
+        android:layout_marginTop="12dp"
+        android:text="ShowAll"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.526"
+        app:layout_constraintStart_toEndOf="@+id/Efilter"
+        app:layout_constraintTop_toBottomOf="@+id/EDate" />
+
+    <Button
+        android:id="@+id/EAdd"
+        android:layout_width="112dp"
+        android:layout_height="69dp"
+        android:layout_marginTop="12dp"
+        android:text="Add"
+        app:layout_constraintEnd_toStartOf="@+id/Efilter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/EDate" />
+
+    <ListView
+        android:id="@+id/Seif"
+        android:layout_width="328dp"
+        android:layout_height="117dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.361"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Efilter" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
